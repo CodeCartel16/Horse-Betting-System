@@ -1,0 +1,11 @@
+{
+    "bets": [],
+    "leaderboard": {
+        "\u001b[36mThunder Storm": 2000.0,
+        "\u001b[36mBlack Arrow": 5250.0,
+        "\u001b[36mDesert Wind": 28750.0
+    },
+    "balance": 28750.0,
+    "wins": 3,
+    "losses": 0
+}
